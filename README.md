@@ -1,4 +1,6 @@
-<h1 align="center">Hi 👋, I'm Jisnu Hazra,A passionate Frontend Developer from India.</h1>
+<h1 align="center">Hi 👋, I'm Jisnu Hazra</h1>
+<h3 align="center">A passionate Frontend Developer from India.</h3>
+
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jisnu3&label=Profile%20views&color=0e75b6&style=flat" alt="jisnu3" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=jisnu3" alt="jisnu3" /></a> </p>
@@ -8,6 +10,8 @@
 - 🌱 I’m currently learning **Advanced Java**
 
 - 👨‍💻 All of my projects are available at [https://portfolio-ten-fawn-znf4zxzxya.vercel.app/](https://portfolio-ten-fawn-znf4zxzxya.vercel.app/)
+
+- 💬 I'm a **Designer**
 
 - 📫 How to reach me **JISNUHAZRA@GMAIL.COM**
 
